@@ -1,41 +1,3 @@
-<!--
-  best-roofing-now-demo.html
-  ==========================
-  Built 2026-07-17 under the contractor-demo-v2 spec (skills/pmgpt-site-builder/templates/contractor-demo-v2.md).
-  Prospect: Best Roofing Now LLC, Charlotte, NC. Roofing. Owner: Harold Turner.
-  Dossier prospect ID: 1bb19121-1c63-46d8-b933-ac9444bae149.
-  Published to PayMeGPT page: best-roofing-now.
-
-  DESIGNER'S NOTE (D2 call, required by the v2 spec):
-  Scraped bestroofingnow.com. Findings: the site uses a deliberate red-on-dark brand story
-  throughout, anchored in #dc2626 red CTAs, dark backgrounds, and a veteran-owned identity
-  that carries through every page. A real logo mark exists (red shield/roofline motif).
-  This is bucket (a) REAL BRAND: CONFORM. The red is not a stock template default; it is
-  a considered choice tied to the veteran identity and CertainTeed/GAF dual certification.
-  The red is deepened slightly to #B91C1C for richer dark-mode contrast while staying
-  recognizably "their red." Canvas is #0A0A0C (near-void), bone white for body copy.
-  Font pairing chosen fresh per D4 guidance: Archivo (display, bold/technical) + Newsreader
-  (body, editorial serif), fresh from the build catalog -- Fraunces used in craftsman-pilot,
-  Big Shoulders in Peak Roofing, Cormorant in Midnight Authority. Archivo+Newsreader not
-  previously paired.
-
-  D3 image: bestroofingnow.com Next.js image at /images/stock/roof-aerial-home-1.jpg.
-  Treated with scrim + grain filter + duotone toward #B91C1C red accent.
-  Fallback: estage-test.b-cdn.net aerial-home image.
-
-  D4 personality layer:
-  - Scenario: Charlotte homeowner discovers hail damage after July storm, Saturday afternoon,
-    needs inspection before Monday adjuster call.
-  - Trade SVG: roof gable/peak with shingles, inline in header brandmark.
-  - Stat: $12,000-$22,000+ average NC hail-damage roof insurance payout.
-    Sources: skylightroofing.com/average-insurance-payout-hail/ (~$12k avg national);
-    oldtimersroofing.com/north-carolina-roof-insurance-changes-2026/ ($12k-$22k+ NC full replacements).
-  - Dossier detail: 500+ roofs installed, Northlake/Lake Norman service area.
-
-  Animation standard: SMS sequencer and stat counter both re-arm and re-play on scroll
-  re-entry; manual replay affordance on both; prefers-reduced-motion fallback shows
-  final states immediately.
--->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -371,7 +333,7 @@
 <header class="site-header">
   <div class="header-inner">
     <div class="brand">
-      <!-- D4 Trade SVG: roof gable/peak with shingles -->
+      
       <svg class="brand-svg" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <!-- Roof silhouette -->
         <path d="M4 26 L20 10 L36 26" stroke="#B91C1C" stroke-width="2.2" stroke-linejoin="round" fill="none"/>
@@ -455,8 +417,8 @@
           <div class="typing-indicator" id="typing2" aria-hidden="true">
             <span></span><span></span><span></span>
           </div>
-          <div class="bubble ai" id="b2" aria-label="AI receptionist reply">
-            Hi, I'm Best Roofing Now's AI receptionist. Absolutely, we can get an inspector out today or Sunday before your adjuster call. What part of Charlotte are you in?
+          <div class="bubble ai" id="b2" aria-label="Text-back reply">
+            Hi, this is Best Roofing Now. Absolutely, we can get an inspector out today or Sunday before your adjuster call. What part of Charlotte are you in?
             <span class="badge">AI replied in 18 seconds</span>
             <span class="stamp">Sat 2:14 PM</span>
           </div>
@@ -470,7 +432,7 @@
           <div class="typing-indicator" id="typing4" aria-hidden="true">
             <span></span><span></span><span></span>
           </div>
-          <div class="bubble ai" id="b4" aria-label="AI receptionist follow-up">
+          <div class="bubble ai" id="b4" aria-label="Text-back follow-up">
             We cover Northlake and can document the damage with photos for your adjuster. A crew member will text you in the next 5 minutes to confirm today's slot.
             <span class="stamp">Sat 2:15 PM</span>
           </div>
@@ -490,12 +452,7 @@
 </section>
 
 <!-- ============================================================ MATH / STAT -->
-<!--
-  D4 stat sources:
-  - skylightroofing.com/average-insurance-payout-hail/ (~$12,000 national average hail-damage insurance payout)
-  - oldtimersroofing.com/north-carolina-roof-insurance-changes-2026/ ($12,000–$22,000+ NC full roof replacements)
-  Stat framing: value of ONE missed storm call, not a monthly aggregate. Cannot go stale.
--->
+
 <section class="math-section reveal" aria-label="Revenue at risk stat">
   <div class="container">
     <div class="math-inner">
@@ -550,7 +507,7 @@
         <div class="how-body">
           Saturday afternoon after a storm. You are on a job in Northlake. The phone rings, goes to voicemail. Normally that homeowner calls the next roofer on their list, gets through, and books the inspection. You find out about the missed opportunity two days later when you check the missed calls log.
           <br><br>
-          With AI receptionist running, that call becomes a text conversation in under 20 seconds. The homeowner gets a response before they even finish typing the next roofer's name into Google.
+          With instant text-back running, that call becomes a text conversation in under 20 seconds. The homeowner gets a response before they even finish typing the next roofer's name into Google.
         </div>
       </div>
       <!-- Supporting items -->
